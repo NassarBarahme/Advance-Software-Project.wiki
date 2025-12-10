@@ -1,54 +1,16 @@
-<div align="center">
-
 # HealthPal – Digital Healthcare Platform
 
-A comprehensive RESTful API platform designed to support Palestinians with medical access, remote consultations, medicine coordination, and donation-based treatment sponsorship.
+Welcome to the official documentation Wiki for the HealthPal API project.  
+This Wiki provides a structured, easy-to-navigate reference for understanding the platform’s purpose, architecture, setup, features, and technical implementation.
 
----
+HealthPal is a digital healthcare solution designed to support Palestinian communities by offering remote consultations, medical case sponsorships, medication coordination, mental health support, and health education.
 
-[Project Documentation](./Project-Documentation) • [Quick Start](./Quick-Start) • [API Documentation](./API-Documentation)
+Use the sidebar to navigate through different documentation sections.
 
-</div>
-
----
-
-## 📌 Overview
-
-HealthPal is a digital healthcare system built during the Advanced Software Programming course.  
-The platform focuses on bridging patients, doctors, donors, NGOs, and medical missions into one ecosystem.
-
-### Problem Statement
-Palestinians face:
-- Limited access to medical consultations  
-- Financial barriers to treatment  
-- Medication shortages  
-- Lack of mental health support  
-- Fragmented medical information  
-
-### Proposed Solution
-HealthPal provides:
-- Remote medical consultations  
-- Donation/sponsorship for medical cases  
-- Medication coordination  
-- Mental health programs  
-- Public health alerts  
-- NGO medical mission support  
-
----
-
-## 📌 Pages in This Wiki
-
-- [Quick Start](./Quick-Start)  
-- [Project Documentation](./Project-Documentation)  
-- [Project Structure](./Project-Structure)  
-- [API Documentation](./API-Documentation)  
-- [Testing](./Testing)  
-- [Deployment](./Deployment)  
-
----
-
-<div align="center">
-
-**Made for the Palestinian healthcare community**  
-
-</div>
+## Sections
+- Quick Start
+- Project Documentation
+- Project Structure
+- API Documentation
+- Testing
+- Deployment
