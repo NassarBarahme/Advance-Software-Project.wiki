@@ -292,6 +292,6 @@ docker-compose up --build
 
 - Open an issue on GitHub
 - Contact the development team
-- Review the [detailed documentation](./DESCRIPTION.md)
+- Review the [detailed documentation](https://github.com/NassarBarahme/Advance-Software-Project/wiki/Description)
 
 ---
