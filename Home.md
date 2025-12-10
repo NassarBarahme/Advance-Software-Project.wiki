@@ -272,7 +272,7 @@ docker-compose up --build
 
 ##  Documentation Pages
 
-- **[Detailed Project Description →](./DESCRIPTION.md)** - Comprehensive feature documentation, API endpoints, database schema, and implementation details
+- **[Detailed Project Description →](https://github.com/NassarBarahme/Advance-Software-Project/wiki/Description)** - Comprehensive feature documentation, API endpoints, database schema, and implementation details
 
 ---
 
