@@ -4,13 +4,13 @@
 
 ---
 
-## 🏥 Project Overview
+##  Project Overview
 
 HealthPal is a comprehensive RESTful API-based digital healthcare platform designed to provide Palestinians with access to medical support, remote consultations, medicine coordination, and donation-driven treatment sponsorships. The platform bridges patients, doctors, donors, and medical NGOs to help overcome the collapse or inaccessibility of local healthcare systems.
 
 ---
 
-## 📊 Quick Facts
+##  Quick Facts
 
 | Attribute | Details |
 |-----------|---------|
@@ -24,7 +24,7 @@ HealthPal is a comprehensive RESTful API-based digital healthcare platform desig
 
 ---
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Palestinians face critical healthcare challenges:
 - **Limited Access**: Difficulty accessing medical consultations due to infrastructure collapse
@@ -35,7 +35,7 @@ Palestinians face critical healthcare challenges:
 
 ---
 
-## 💡 Solution
+##  Solution
 
 HealthPal provides a unified digital platform that:
 
@@ -48,7 +48,7 @@ HealthPal provides a unified digital platform that:
 
 ---
 
-## 🏗️ Core Architecture
+##  Core Architecture
 
 ### Technology Selection Justification
 
@@ -92,7 +92,7 @@ HealthPal provides a unified digital platform that:
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 ### 1. Remote Medical Consultations
 - Virtual clinic with multiple specialties
@@ -132,7 +132,7 @@ HealthPal provides a unified digital platform that:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Advance-Software-Project/
@@ -163,7 +163,7 @@ Advance-Software-Project/
 
 ---
 
-## 🔐 Security Features
+##  Security Features
 
 - **JWT Authentication**: Stateless token-based auth
 - **Password Hashing**: bcryptjs with salt rounds
@@ -175,7 +175,7 @@ Advance-Software-Project/
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Backend
 - **Node.js** (v18+) - JavaScript runtime
@@ -200,7 +200,7 @@ Advance-Software-Project/
 
 ---
 
-## 📊 API Overview
+##  API Overview
 
 ### Base URL
 ```
@@ -224,7 +224,7 @@ http://localhost:3000/api
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js (v18+)
@@ -270,13 +270,13 @@ docker-compose up --build
 
 ---
 
-## 📚 Documentation Pages
+##  Documentation Pages
 
 - **[Detailed Project Description →](./DESCRIPTION.md)** - Comprehensive feature documentation, API endpoints, database schema, and implementation details
 
 ---
 
-## 🤝 Team
+##  Team
 
 **HealthPal Development Team**
 - Waleed Rabi
