@@ -780,10 +780,10 @@ chore: update dependencies
 ##  Contact & Support
 
 **Development Team:**
-- Waleed Rabi - Backend Development
-- Nassar Barahmeh - Database Design
-- Sally Amjad - API Development
-- Suha Aburidi - Frontend Integration
+- Waleed Rabi - 
+- Nassar Barahmeh - 
+- Sally Amjad - 
+- Suha Aburidi -
 
 **Course Instructor:**
 - Dr. Amjad AbuHassan
