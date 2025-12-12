@@ -273,7 +273,7 @@ api_logs
 
 
 
-**Total: 76+ API Endpoints**
+
 
 ---
 
